@@ -1,0 +1,501 @@
+{
+  "history": [
+    {
+      "id": "795d9e7d-c03d-4800-ac89-e31c90066ed3",
+      "url": "https://news.ycombinator.com",
+      "name": "news.ycombinator.com",
+      "source": "news.ycombinator.com",
+      "fields": [
+        "title",
+        "link",
+        "image",
+        "description"
+      ],
+      "items_count": 35,
+      "method": "auto",
+      "query": null,
+      "created_at": "2026-03-28T10:54:53.760555+00:00"
+    },
+    {
+      "id": "9cc76d3d-99a9-4fdd-a177-76f3c2cb5554",
+      "url": "https://www.zecurx.com/resources/research",
+      "name": "www.zecurx.com",
+      "source": "www.zecurx.com",
+      "fields": [
+        "title",
+        "link",
+        "description"
+      ],
+      "items_count": 5,
+      "method": "auto",
+      "query": null,
+      "created_at": "2026-03-12T16:39:42.855875+00:00"
+    },
+    {
+      "id": "ea7e6b6c-6d74-40b2-b44b-1660f67acf3a",
+      "url": "https://www.zecurx.com/resources/research",
+      "name": "www.zecurx.com",
+      "source": "www.zecurx.com",
+      "fields": [
+        "title",
+        "link",
+        "description"
+      ],
+      "items_count": 5,
+      "method": "auto",
+      "query": null,
+      "created_at": "2026-03-12T16:37:02.322242+00:00"
+    },
+    {
+      "id": "b30db305-0864-4c86-a347-7d61701621d7",
+      "url": "https://www.zecurx.com/resources/research",
+      "name": "www.zecurx.com",
+      "source": "www.zecurx.com",
+      "fields": [
+        "title",
+        "link",
+        "description"
+      ],
+      "items_count": 5,
+      "method": "auto",
+      "query": null,
+      "created_at": "2026-03-12T16:33:48.542362+00:00"
+    },
+    {
+      "id": "d626b4ec-bfd7-44b2-87c0-85b0117a0882",
+      "url": "https://www.zecurx.com/resources/research",
+      "name": "www.zecurx.com",
+      "source": "www.zecurx.com",
+      "fields": [
+        "link",
+        "title"
+      ],
+      "items_count": 5,
+      "method": "nlp",
+      "query": "Extract article title and link",
+      "created_at": "2026-03-12T16:31:28.791321+00:00"
+    },
+    {
+      "id": "85ed2d55-e136-4325-ac33-0bee6ac89501",
+      "url": "https://www.zecurx.com/resources/research",
+      "name": "www.zecurx.com",
+      "source": "www.zecurx.com",
+      "fields": [
+        "title",
+        "link",
+        "description"
+      ],
+      "items_count": 5,
+      "method": "auto",
+      "query": null,
+      "created_at": "2026-03-12T16:30:27.918005+00:00"
+    },
+    {
+      "id": "dee6e28d-9b97-4063-acc0-e3d185b4a836",
+      "url": "https://news.ycombinator.com",
+      "name": "news.ycombinator.com",
+      "source": "news.ycombinator.com",
+      "fields": [
+        "title",
+        "link",
+        "image",
+        "description"
+      ],
+      "items_count": 35,
+      "method": "auto",
+      "query": null,
+      "created_at": "2026-03-12T16:28:41.643330+00:00"
+    }
+  ],
+  "public_apis": {
+    "zecurx-resources-research": {
+      "id": "22248c71-f88a-4870-b3de-e89d108d4e75",
+      "slug": "zecurx-resources-research",
+      "name": "Zecurx Resources Research",
+      "url": "https://www.zecurx.com/resources/research",
+      "source": "www.zecurx.com",
+      "fields": [
+        "title",
+        "link",
+        "description"
+      ],
+      "items_count": 5,
+      "items": [
+        {
+          "title": "Show HN: OpenTabs – Your AI calls Slack's internal API through the browser",
+          "link": "https://github.com/opentabs-dev/opentabs",
+          "description": "github.com•1m agoShow HN: OpenTabs – Your AI calls Slack's internal API through the browserYour browser is already logged in. Let your AI use it. - opentabs-dev/opentabsApp Security"
+        },
+        {
+          "title": "What we learned building 100 API integrations with OpenCode",
+          "link": "https://nango.dev/blog/learned-building-100-api-integrations-with-opencode",
+          "description": "nango.dev•3m agoWhat we learned building 100 API integrations with OpenCodeApp Security"
+        },
+        {
+          "title": "I built a system that turns tax law from 100 regions into executable rules",
+          "link": "https://www.getsphere.com/blog/building-tram",
+          "description": "getsphere.com•8m agoI built a system that turns tax law from 100 regions into executable rulesIndustry News"
+        },
+        {
+          "title": "Show HN: NatShell Local-first natural language shell (no cloud, no API keys)",
+          "link": "https://github.com/Barent/natshell",
+          "description": "github.com•26m agoShow HN: NatShell Local-first natural language shell (no cloud, no API keys)Natural language shell interface for Linux/Mac/WSL — a local-first agentic TUI powered by a bundled LLM - Barent/natshellApp Security"
+        },
+        {
+          "title": "Personal AI Agents Like OpenClaw Are a Security Nightmare",
+          "link": "https://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare",
+          "description": "blogs.cisco.com•26m agoPersonal AI Agents Like OpenClaw Are a Security NightmareThis blog is written in collaboration by Amy Chang, Vineeth Sai Narajala, and Idan Habler Over the past few weeks, Clawdbot (then renamed Moltbot, laterIndustry News"
+        }
+      ],
+      "history_id": null,
+      "created_at": "2026-03-12T16:31:07.220109+00:00",
+      "endpoint": "/api/public/zecurx-resources-research"
+    },
+    "zecurx-resources-research-2": {
+      "id": "59724a93-75a3-4cd6-bef5-87de37edcdd8",
+      "slug": "zecurx-resources-research-2",
+      "name": "Zecurx Resources Research 2",
+      "url": "https://www.zecurx.com/resources/research",
+      "source": "www.zecurx.com",
+      "fields": [
+        "link",
+        "title"
+      ],
+      "items_count": 5,
+      "items": [
+        {
+          "link": "https://github.com/opentabs-dev/opentabs",
+          "title": "Show HN: OpenTabs – Your AI calls Slack's internal API through the browser"
+        },
+        {
+          "link": "https://nango.dev/blog/learned-building-100-api-integrations-with-opencode",
+          "title": "What we learned building 100 API integrations with OpenCode"
+        },
+        {
+          "link": "https://www.getsphere.com/blog/building-tram",
+          "title": "I built a system that turns tax law from 100 regions into executable rules"
+        },
+        {
+          "link": "https://github.com/Barent/natshell",
+          "title": "Show HN: NatShell Local-first natural language shell (no cloud, no API keys)"
+        },
+        {
+          "link": "https://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare",
+          "title": "Personal AI Agents Like OpenClaw Are a Security Nightmare"
+        }
+      ],
+      "history_id": null,
+      "created_at": "2026-03-12T16:31:40.714653+00:00",
+      "endpoint": "/api/public/zecurx-resources-research-2"
+    },
+    "zecurx-resources-research-3": {
+      "id": "707eb2a4-14bf-4c12-9071-6422fa1f3879",
+      "slug": "zecurx-resources-research-3",
+      "name": "Zecurx Resources Research 3",
+      "url": "https://www.zecurx.com/resources/research",
+      "source": "www.zecurx.com",
+      "fields": [
+        "link",
+        "title"
+      ],
+      "items_count": 5,
+      "items": [
+        {
+          "link": "https://github.com/opentabs-dev/opentabs",
+          "title": "Show HN: OpenTabs – Your AI calls Slack's internal API through the browser"
+        },
+        {
+          "link": "https://nango.dev/blog/learned-building-100-api-integrations-with-opencode",
+          "title": "What we learned building 100 API integrations with OpenCode"
+        },
+        {
+          "link": "https://www.getsphere.com/blog/building-tram",
+          "title": "I built a system that turns tax law from 100 regions into executable rules"
+        },
+        {
+          "link": "https://github.com/Barent/natshell",
+          "title": "Show HN: NatShell Local-first natural language shell (no cloud, no API keys)"
+        },
+        {
+          "link": "https://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare",
+          "title": "Personal AI Agents Like OpenClaw Are a Security Nightmare"
+        }
+      ],
+      "history_id": null,
+      "created_at": "2026-03-12T16:31:45.925373+00:00",
+      "endpoint": "/api/public/zecurx-resources-research-3"
+    },
+    "zecurx-resources-research-4": {
+      "id": "d1aae81a-5024-4102-813c-8ac0ae88d2ea",
+      "slug": "zecurx-resources-research-4",
+      "name": "Zecurx Resources Research 4",
+      "url": "https://www.zecurx.com/resources/research",
+      "source": "www.zecurx.com",
+      "fields": [
+        "title",
+        "link",
+        "description"
+      ],
+      "items_count": 5,
+      "items": [
+        {
+          "title": "Show HN: OpenTabs – Your AI calls Slack's internal API through the browser",
+          "link": "https://github.com/opentabs-dev/opentabs",
+          "description": "github.com•11m agoShow HN: OpenTabs – Your AI calls Slack's internal API through the browserYour browser is already logged in. Let your AI use it. - opentabs-dev/opentabsApp Security"
+        },
+        {
+          "title": "What we learned building 100 API integrations with OpenCode",
+          "link": "https://nango.dev/blog/learned-building-100-api-integrations-with-opencode",
+          "description": "nango.dev•12m agoWhat we learned building 100 API integrations with OpenCodeApp Security"
+        },
+        {
+          "title": "I built a system that turns tax law from 100 regions into executable rules",
+          "link": "https://www.getsphere.com/blog/building-tram",
+          "description": "getsphere.com•17m agoI built a system that turns tax law from 100 regions into executable rulesIndustry News"
+        },
+        {
+          "title": "Show HN: NatShell Local-first natural language shell (no cloud, no API keys)",
+          "link": "https://github.com/Barent/natshell",
+          "description": "github.com•35m agoShow HN: NatShell Local-first natural language shell (no cloud, no API keys)Natural language shell interface for Linux/Mac/WSL — a local-first agentic TUI powered by a bundled LLM - Barent/natshellApp Security"
+        },
+        {
+          "title": "Personal AI Agents Like OpenClaw Are a Security Nightmare",
+          "link": "https://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare",
+          "description": "blogs.cisco.com•35m agoPersonal AI Agents Like OpenClaw Are a Security NightmareThis blog is written in collaboration by Amy Chang, Vineeth Sai Narajala, and Idan Habler Over the past few weeks, Clawdbot (then renamed Moltbot, laterIndustry News"
+        }
+      ],
+      "history_id": null,
+      "created_at": "2026-03-12T16:44:15.856075+00:00",
+      "endpoint": "/api/public/zecurx-resources-research-4"
+    },
+    "hackernews-data": {
+      "id": "8f0541e4-1bac-4883-845b-d38a519c0c3a",
+      "slug": "hackernews-data",
+      "name": "Hackernews Data",
+      "url": "https://news.ycombinator.com",
+      "source": "news.ycombinator.com",
+      "fields": [
+        "title",
+        "link",
+        "image",
+        "description"
+      ],
+      "items_count": 35,
+      "items": [
+        {
+          "title": "Hacker News",
+          "link": "https://news.ycombinator.com",
+          "image": "https://news.ycombinator.com/y18.svg",
+          "description": "Hacker Newsnew|past|comments|ask|show|jobs|submitlogin"
+        },
+        {
+          "title": "Hacker News",
+          "link": "https://news.ycombinator.com",
+          "image": "https://news.ycombinator.com/y18.svg",
+          "description": "Hacker Newsnew|past|comments|ask|show|jobs|submit"
+        },
+        {
+          "title": "CERN uses tiny AI models burned into silicon for real-time LHC data filtering",
+          "link": "https://news.ycombinator.com/vote?id=47552562&how=up&goto=news",
+          "image": null,
+          "description": "1.CERN uses tiny AI models burned into silicon for real-time LHC data filtering(theopenreader.org)81 pointsbyTORcicada2 hours ago|hide|51 comments2.Go hard on agents, not on your filesystem(stanford.edu)365 pointsbymazieres10 hours ago|hide|203 comments3.AMD's Ryzen 9 9950X3D2 Dual Edition crams 208MB of cache into a single chip(arstechnica.com)178 pointsbyzdw8 hours ago|hide|92 comments4.Make macOS consistently bad unironically(lr0.org)419 pointsbyspeckx15 hours ago|hide|299 comments5.Matadisco"
+        },
+        {
+          "title": "TORcicada",
+          "link": "https://news.ycombinator.com/user?id=TORcicada",
+          "image": null,
+          "description": "81 pointsbyTORcicada2 hours ago|hide|51 comments"
+        },
+        {
+          "title": "mazieres",
+          "link": "https://news.ycombinator.com/user?id=mazieres",
+          "image": null,
+          "description": "365 pointsbymazieres10 hours ago|hide|203 comments"
+        },
+        {
+          "title": "zdw",
+          "link": "https://news.ycombinator.com/user?id=zdw",
+          "image": null,
+          "description": "178 pointsbyzdw8 hours ago|hide|92 comments"
+        },
+        {
+          "title": "speckx",
+          "link": "https://news.ycombinator.com/user?id=speckx",
+          "image": null,
+          "description": "419 pointsbyspeckx15 hours ago|hide|299 comments"
+        },
+        {
+          "title": "biggestfan",
+          "link": "https://news.ycombinator.com/user?id=biggestfan",
+          "image": null,
+          "description": "15 pointsbybiggestfan2 hours ago|hide|2 comments"
+        },
+        {
+          "title": "nivethan",
+          "link": "https://news.ycombinator.com/user?id=nivethan",
+          "image": null,
+          "description": "115 pointsbynivethan8 hours ago|hide|27 comments"
+        },
+        {
+          "title": "solaire_oa",
+          "link": "https://news.ycombinator.com/user?id=solaire_oa",
+          "image": null,
+          "description": "46 pointsbysolaire_oa4 hours ago|hide|23 comments"
+        },
+        {
+          "title": "robotnikman",
+          "link": "https://news.ycombinator.com/user?id=robotnikman",
+          "image": null,
+          "description": "248 pointsbyrobotnikman17 hours ago|hide|115 comments"
+        },
+        {
+          "title": "freedomben",
+          "link": "https://news.ycombinator.com/user?id=freedomben",
+          "image": null,
+          "description": "489 pointsbyfreedomben20 hours ago|hide|225 comments"
+        },
+        {
+          "title": "abadar",
+          "link": "https://news.ycombinator.com/user?id=abadar",
+          "image": null,
+          "description": "54 pointsbyabadar6 hours ago|hide|37 comments"
+        },
+        {
+          "title": "yurivish",
+          "link": "https://news.ycombinator.com/user?id=yurivish",
+          "image": null,
+          "description": "5 pointsbyyurivish2 hours ago|hide|discuss"
+        },
+        {
+          "title": "ellg",
+          "link": "https://news.ycombinator.com/user?id=ellg",
+          "image": null,
+          "description": "126 pointsbyellg12 hours ago|hide|62 comments"
+        },
+        {
+          "title": "toomuchtodo",
+          "link": "https://news.ycombinator.com/user?id=toomuchtodo",
+          "image": null,
+          "description": "152 pointsbytoomuchtodo16 hours ago|hide|37 comments"
+        },
+        {
+          "title": "Cider9986",
+          "link": "https://news.ycombinator.com/user?id=Cider9986",
+          "image": null,
+          "description": "175 pointsbyCider998614 hours ago|hide|28 comments"
+        },
+        {
+          "title": "dmcrespo",
+          "link": "https://news.ycombinator.com/user?id=dmcrespo",
+          "image": null,
+          "description": "153 pointsbydmcrespo14 hours ago|hide|44 comments"
+        },
+        {
+          "title": "benbreen",
+          "link": "https://news.ycombinator.com/user?id=benbreen",
+          "image": null,
+          "description": "10 pointsbybenbreen4 hours ago|hide|discuss"
+        },
+        {
+          "title": "goplayoutside",
+          "link": "https://news.ycombinator.com/user?id=goplayoutside",
+          "image": null,
+          "description": "19 pointsbygoplayoutside6 hours ago|hide|5 comments"
+        },
+        {
+          "title": "vrganj",
+          "link": "https://news.ycombinator.com/user?id=vrganj",
+          "image": null,
+          "description": "292 pointsbyvrganj1 day ago|hide|272 comments"
+        },
+        {
+          "title": "surprisetalk",
+          "link": "https://news.ycombinator.com/user?id=surprisetalk",
+          "image": null,
+          "description": "280 pointsbysurprisetalk20 hours ago|hide|63 comments"
+        },
+        {
+          "title": "m-hodges",
+          "link": "https://news.ycombinator.com/user?id=m-hodges",
+          "image": null,
+          "description": "262 pointsbym-hodges20 hours ago|hide|386 comments"
+        },
+        {
+          "title": "8organicbits",
+          "link": "https://news.ycombinator.com/user?id=8organicbits",
+          "image": null,
+          "description": "218 pointsby8organicbits21 hours ago|hide|52 comments"
+        },
+        {
+          "title": "RAAx707",
+          "link": "https://news.ycombinator.com/user?id=RAAx707",
+          "image": null,
+          "description": "238 pointsbyRAAx70720 hours ago|hide|39 comments"
+        },
+        {
+          "title": "jdorfman",
+          "link": "https://news.ycombinator.com/user?id=jdorfman",
+          "image": null,
+          "description": "76 pointsbyjdorfman14 hours ago|hide|22 comments"
+        },
+        {
+          "title": "ramimac",
+          "link": "https://news.ycombinator.com/user?id=ramimac",
+          "image": null,
+          "description": "105 pointsbyramimac16 hours ago|hide|108 comments"
+        },
+        {
+          "title": "ingve",
+          "link": "https://news.ycombinator.com/user?id=ingve",
+          "image": null,
+          "description": "81 pointsbyingve12 hours ago|hide|24 comments"
+        },
+        {
+          "title": "voxadam",
+          "link": "https://news.ycombinator.com/user?id=voxadam",
+          "image": null,
+          "description": "51 pointsbyvoxadam11 hours ago|hide|13 comments"
+        },
+        {
+          "title": "noleary",
+          "link": "https://news.ycombinator.com/user?id=noleary",
+          "image": null,
+          "description": "128 pointsbynoleary18 hours ago|hide|26 comments"
+        },
+        {
+          "title": "udl",
+          "link": "https://news.ycombinator.com/user?id=udl",
+          "image": null,
+          "description": "133 pointsbyudl18 hours ago|hide|71 comments"
+        },
+        {
+          "title": "breve",
+          "link": "https://news.ycombinator.com/user?id=breve",
+          "image": null,
+          "description": "652 pointsbybreve20 hours ago|hide|499 comments"
+        },
+        {
+          "title": "zdw",
+          "link": "https://news.ycombinator.com/user?id=zdw",
+          "image": null,
+          "description": "418 pointsbyzdw19 hours ago|hide|151 comments"
+        },
+        {
+          "title": "More",
+          "link": "https://news.ycombinator.com?p=2",
+          "image": null,
+          "description": null
+        },
+        {
+          "title": "Guidelines",
+          "link": "https://news.ycombinator.com/newsguidelines.html",
+          "image": "https://news.ycombinator.com/s.gif",
+          "description": "Guidelines|FAQ|Lists|API|Security|Legal|Apply to YC|ContactSearch:"
+        }
+      ],
+      "history_id": null,
+      "created_at": "2026-03-28T10:55:13.182159+00:00",
+      "endpoint": "/api/public/hackernews-data"
+    }
+  }
+}
